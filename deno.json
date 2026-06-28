@@ -1,0 +1,12 @@
+{
+  "name": "@quietlyworking/edge-shared",
+  "version": "1.0.0",
+  "exports": {
+    ".": "./mod.ts",
+    "./ses": "./ses.ts",
+    "./cors": "./cors.ts"
+  },
+  "publish": {
+    "include": ["ses.ts", "cors.ts", "mod.ts", "deno.json", "README.md", "CHANGELOG.md", "LICENSE"]
+  }
+}
